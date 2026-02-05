@@ -1,0 +1,1 @@
+# smallsm-wiki
